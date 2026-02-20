@@ -1,0 +1,7 @@
+{
+  "name": "Turf Easy",
+  "description": "The easiest way to discover, book, and manage sports turfs in Chennai with real-time availability and secure payments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
